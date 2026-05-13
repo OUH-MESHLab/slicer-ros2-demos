@@ -15,12 +15,10 @@ can run [GNU Guix](https://guix.gnu.org/).
 Both demos share a single Guix environment defined at the repo root.
 
 <p align="center">
-  <a href="doc/demo.mp4">
-    <img src="doc/demo-poster.jpg" alt="SOFA demo with haptic feedback" width="720">
-  </a>
+  <img src="doc/demo.gif" alt="SOFA demo with haptic feedback" width="720">
   <br>
-  <em>SOFA demo with haptic feedback — click for the
-  <a href="doc/demo.mp4">47-second clip</a>.</em>
+  <em>SOFA demo with haptic feedback (20 s preview, looped). Full
+  47-second clip: <a href="doc/demo.mp4">doc/demo.mp4</a>.</em>
 </p>
 
 ## Hardware
