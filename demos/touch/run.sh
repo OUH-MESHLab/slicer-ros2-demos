@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Demo 1: bare SlicerROS2 + 3D Systems Touch.
 #
 # Starts the Touch USB driver, robot_state_publisher,

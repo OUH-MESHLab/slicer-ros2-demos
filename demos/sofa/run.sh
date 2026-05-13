@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Demo 2: SlicerSOFA + SlicerROS2 organ-deformation demo with haptic
 # force feedback.
 #
