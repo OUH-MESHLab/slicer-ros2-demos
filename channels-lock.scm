@@ -1,12 +1,18 @@
 ;; Pinned channel set for reproducible builds of the Touch demo.
-;; Copied from guix-systole/channels-lock.scm @ main (3e3db79); trimmed
-;; channels (tailscale, systole-artwork) that this demo doesn't need.
+;;
+;; - guix / nonguix pins match ~/src/sofa-ros-haptic-demo (known-working
+;;   on the current Guix System host; the newer pins from guix-systole's
+;;   own channels-lock hit `make-custom-binary-output-port: unbound
+;;   variable` in the inferior's guix/status.scm).
+;; - guix-systole / guix-xlibre pins are the freshest from guix-systole.
+;; - systole-artwork is declared as a dependent channel by guix-systole's
+;;   .guix-channel and is pinned here to keep the lock reproducible.
 (list (channel
         (name 'guix)
-        (url "https://codeberg.org/guix/guix.git")
+        (url "https://git.guix.gnu.org/guix.git")
         (branch "master")
         (commit
-          "ebe4cc6b3b7c02f691c4ce236a9a7c98746205a4")
+          "6a483ed7c607b01003edb9cb118c9f89c9d457e9")
         (introduction
           (make-channel-introduction
             "9edb3f66fd807b096b48283debdcddccfea34bad"
@@ -17,7 +23,7 @@
         (url "https://gitlab.com/nonguix/nonguix")
         (branch "master")
         (commit
-          "cbf5bd14cc0888caee8cf6e6abd9ec7c111307d7")
+          "f5338f63fce69622ce06f93fe02524967e1f30d4")
         (introduction
           (make-channel-introduction
             "897c1a470da759236cc11798f4e0a5f7d4d59fbc"
@@ -34,4 +40,10 @@
         (url "https://github.com/systoleos/guix-systole")
         (branch "main")
         (commit
-          "3b428109bf9bbad116443bc5664dae3533d2ac4f")))
+          "3b428109bf9bbad116443bc5664dae3533d2ac4f"))
+      (channel
+        (name 'systole-artwork)
+        (url "https://github.com/systoleos/guix-systole-artwork")
+        (branch "main")
+        (commit
+          "26e4f71bf518a03c646d42d7c65ec8529f3c63a6")))
